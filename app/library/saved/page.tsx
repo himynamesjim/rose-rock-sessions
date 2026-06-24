@@ -18,7 +18,7 @@ export default function SavedSessionsPage() {
             </h1>
           </div>
           <p className="text-gray-400">
-            Sessions you've saved for later
+            Sessions you&apos;ve saved for later
           </p>
         </div>
 

@@ -43,7 +43,7 @@ export default function MembershipPage() {
               Choose Your Membership
             </h1>
             <p className="text-xl text-gray-300 max-w-2xl mx-auto">
-              Support Oklahoma's finest songwriters and get access to intimate,
+              Support Oklahoma&apos;s finest songwriters and get access to intimate,
               archival live sessions.
             </p>
           </div>
@@ -104,8 +104,8 @@ export default function MembershipPage() {
             <p className="text-gray-300 mb-4">
               Rose Rock Sessions is a passion project dedicated to preserving
               and sharing the intimate magic of live music. As a Founding
-              Listener, you're not just getting access to exclusive content —
-              you're directly supporting the artists and helping us continue to
+              Listener, you&apos;re not just getting access to exclusive content —
+              you&apos;re directly supporting the artists and helping us continue to
               bring their music to the world.
             </p>
             <p className="text-gray-400 text-sm">

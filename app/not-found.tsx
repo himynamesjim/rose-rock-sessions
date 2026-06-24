@@ -14,7 +14,7 @@ export default function NotFound() {
           Session Not Found
         </h2>
         <p className="text-gray-400 mb-8 max-w-md">
-          Looks like this session hasn't been recorded yet. Head back to the
+          Looks like this session hasn&apos;t been recorded yet. Head back to the
           archive to explore our collection.
         </p>
         <Link

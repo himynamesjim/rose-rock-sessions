@@ -19,7 +19,7 @@ export default function FavoritesPage() {
             </h1>
           </div>
           <p className="text-gray-400">
-            {favoriteSessions.length} session{favoriteSessions.length !== 1 ? 's' : ''} you've
+            {favoriteSessions.length} session{favoriteSessions.length !== 1 ? 's' : ''} you&apos;ve
             marked as favorites
           </p>
         </div>
